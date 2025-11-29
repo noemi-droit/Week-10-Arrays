@@ -1,0 +1,85 @@
+/* ------------------------
+   GENERAL PAGE STYLING
+   ------------------------ */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+main {
+  background-color: hsl(0, 0%, 99%);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+/* ------------------------
+   HEADING
+   ------------------------ */
+h1 {
+  text-align: center;
+  color: #05010c;
+  margin-bottom: 20px;
+}
+
+/* ------------------------
+   BUTTONS " Add Multiple Items "
+   ------------------------ */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+/* ------------------------
+   BULLETED LIST
+   ------------------------ */
+ul#groceryList {
+  list-style-type: disc;       /* Ensure bullets are visible */
+  padding-left: 20px;          /* Indentation for bullet style */
+  margin-top: 20px;
+  color :#05010c;
+}
+
+/* Each list item */
+ul#groceryList li {
+  list-style-type: disc;        /* Force bullet for each <li> */
+  list-style-position: inside;  /* Show bullet before text */
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #333;
+
+}
+
+/* ------------------------
+   REMOVE BUTTON
+   ------------------------ */
+ul#groceryList li button {
+  background-color: #dc3545;
+  font-size: 14px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+ul#groceryList li button:hover {
+  background-color: #c82333;
+}
+
+
